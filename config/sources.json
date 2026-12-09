@@ -1,0 +1,18 @@
+{
+  "personality": {
+    "provider": "osf",
+    "id": "hgnsm",
+    "doi": "10.1038/s41586-026-10992-9"
+  },
+  "autism_age": {
+    "provider": "figshare",
+    "id": "29566052",
+    "version": 2,
+    "doi": "10.1038/s41586-025-09542-6"
+  },
+  "autism_overall": {
+    "provider": "figshare",
+    "id": "14671989",
+    "doi": "10.1038/s41588-019-0344-8"
+  }
+}

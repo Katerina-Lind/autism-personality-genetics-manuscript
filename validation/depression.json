@@ -1,0 +1,37 @@
+{
+  "spec": "depression",
+  "matrix_dir": "runs/depression/results/main",
+  "traits": [
+    "O",
+    "C",
+    "E",
+    "A",
+    "N",
+    "ASD_early",
+    "ASD_late",
+    "ADHD",
+    "DEP",
+    "IQ",
+    "EA"
+  ],
+  "validation": {
+    "beta_rows": 60,
+    "unique_M6_rows": 15,
+    "total_r2_rows": 12,
+    "saved_reference_rows": 60
+  },
+  "matrix_sha256": {
+    "S.csv": "0f050c1f56f1220c4eeddd2c64c52b8d5cfedc5d53d30fe2b7b5bfcdc4133741",
+    "V.csv": "13eeb1b511c0a348a324638e76a597427b18ba3cfdbc9884aa5a9672f7767c27"
+  },
+  "test_families": {
+    "beta_between": 20,
+    "beta_change_between": 15,
+    "beta_change_within": 30,
+    "rg_between": 5,
+    "unique_between": 20,
+    "unique_pairwise_between": 10
+  },
+  "r2_unit": "fraction",
+  "inference": "centred finite-difference full-covariance delta method; pointwise normal CI; Holm within each listed family and specification"
+}

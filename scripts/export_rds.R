@@ -1,0 +1,8 @@
+args <- commandArgs(TRUE)
+stopifnot(length(args)==3)
+f <- readRDS(args[1]); ids <- strsplit(args[3],',',fixed=TRUE)[[1]]; n <- length(ids)
+stopifnot(all(dim(f$S)==n),all(dim(f$V)==n*(n+1)/2))
+if (!is.null(rownames(f$S))) stopifnot(identical(rownames(f$S),ids))
+S <- f$S; dimnames(S) <- list(ids,ids); k <- which(lower.tri(S,diag=TRUE),arr.ind=TRUE); labels <- paste(ids[k[,1]],ids[k[,2]],sep=':'); V <- f$V; dimnames(V) <- list(labels,labels); I <- f$I;dimnames(I)<-list(ids,ids)
+for (name in c('S','V')) write.csv(get(name),file.path(args[2],paste0(name,'.csv')))
+write.csv(I,file.path(args[2],'intercepts.csv'))

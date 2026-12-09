@@ -1,0 +1,9 @@
+Domain	Phenotype	Source / release	N used in LDSC
+Personality	Openness, conscientiousness, extraversion, agreeableness, neuroticism	Schwaba et al. (2026); ReGPC EUR, excluding 23andMe	SNP-specific N
+ASD factors	Earlier- and later-diagnosis-related latent genetic factors	Zhang et al. (2025)	Publisher-provided SNP-specific effective N
+Overall ASD	ASD case–control GWAS; descriptive reference	Grove et al. (2019)	46,350 total (analysis scaling)
+Psychiatric	ADHD	Demontis et al. (2023)	Approximate pooled effective N
+Psychiatric	Internalising factor	Grotzinger et al. (2026)	1,637,337 (fixed implied N)
+Cognitive	Intelligence	Savage et al. (2018)	SNP-specific N
+Educational	Educational attainment	Okbay et al. (2022); EA4 excluding 23andMe	765,283 (fixed N)
+Sensitivity	Depression (substitutes for internalising)	CNCR release; citation to be verified	Reported SNP N; convention to be verified

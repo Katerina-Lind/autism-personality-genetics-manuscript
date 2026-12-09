@@ -1,0 +1,6 @@
+Packaging verification, 8 December 2026
+PASS: 300 expanded Holm tests, contrast identities, block decomposition, and all 30 manuscript Table 2 cells.
+PASS: three pytest tests, including primary and expanded inference on synthetic labelled covariance matrices, plus archive result checks.
+PASS: figure generation from distributed tables (main equivalent layouts and two supplementary figures).
+PASS: original main PNGs and formatted tables extracted from the current Methods and Results DOCX.
+Not tested: numerical recomputation from the original S/V matrices or raw GWAS/LDSC rerun (not supplied).

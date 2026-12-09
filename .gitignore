@@ -1,0 +1,16 @@
+.DS_Store
+._*
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.Rhistory
+.RData
+.env
+.venv/
+build/
+data/
+runs/
+*.rds
+*.RData
+*.sumstats.gz
+*.log

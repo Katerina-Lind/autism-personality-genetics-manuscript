@@ -1,0 +1,8 @@
+{
+  "sources": {
+    "recomputed": "autism_personality_v1_1_results.tar.gz",
+    "original_code": "autism_personality_methods_results.tar.gz",
+    "main_exhibits": "Autism_personality_Methods_Results_v1_1.docx"
+  },
+  "note": "Original result estimates retained; private absolute matrix paths replaced with relative paths. No S/V or GWAS files redistributed."
+}

@@ -1,0 +1,37 @@
+{
+  "spec": "common",
+  "matrix_dir": "runs/common/results/main",
+  "traits": [
+    "O",
+    "C",
+    "E",
+    "A",
+    "N",
+    "ASD_early",
+    "ASD_late",
+    "ADHD",
+    "INT",
+    "IQ",
+    "EA"
+  ],
+  "validation": {
+    "beta_rows": 60,
+    "unique_M6_rows": 15,
+    "total_r2_rows": 12,
+    "saved_reference_rows": 60
+  },
+  "matrix_sha256": {
+    "S.csv": "e8decc4958a5d9fa936854a24d2489c6246ec5eaf987feea18c4b46147dc52a7",
+    "V.csv": "174e8d2065f5e22fc25573b53c4b7869cab91746e4dcca873b45c9962dfe9ac0"
+  },
+  "test_families": {
+    "beta_between": 20,
+    "beta_change_between": 15,
+    "beta_change_within": 30,
+    "rg_between": 5,
+    "unique_between": 20,
+    "unique_pairwise_between": 10
+  },
+  "r2_unit": "fraction",
+  "inference": "centred finite-difference full-covariance delta method; pointwise normal CI; Holm within each listed family and specification"
+}
