@@ -1,6 +1,6 @@
 # Genetic overlap between autism and the Big Five personality dimensions
 
-Paper-specific analysis and supplementary materials for the manuscript examining genetic overlap with ASD factors associated with earlier and later diagnosis. This is a clean submission candidate, based on the expanded v1.1 analysis, not a continuation of the old exploratory repository. The final paper title, authors, journal and DOI will be added after author approval.
+Paper-specific analysis and supplementary materials for the manuscript examining genetic overlap with ASD factors associated with earlier and later diagnosis. The final paper title,                                                   journal and DOI will be added after approval.
 
 ## Contents
 
